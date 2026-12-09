@@ -1,7 +1,7 @@
 # Stage 1 runs on the build host and only turns uv.lock into a pinned
 # requirements file, so the target image never needs a uv binary. That keeps
 # the linux/386 and linux/arm/v7 images building.
-FROM --platform=$BUILDPLATFORM ghcr.io/astral-sh/uv:0.13.6-python3.14-alpine AS lock
+FROM --platform=$BUILDPLATFORM ghcr.io/astral-sh/uv:0.13.6-python3.14-alpine@sha256:a069b57ec30ef94da43700a7332b162a13adb0b8a1cfba4e0b62c1a9727153c4 AS lock
 
 WORKDIR     /app
 COPY        pyproject.toml uv.lock ./
