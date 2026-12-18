@@ -7,7 +7,7 @@ WORKDIR     /app
 COPY        pyproject.toml uv.lock ./
 RUN         uv export --frozen --no-dev --no-emit-project --no-hashes -o /requirements.txt
 
-FROM python:3.14.10-alpine@sha256:eb2c62658b8d51bff0acc408504b76521d02030de56a8a3c1e830083e89b89d2
+FROM python:3.14.11-alpine@sha256:9d944bbbe74e157fd2489f44c5217fdf29c5edde90a11f1a99626570ae0ce193
 
 # renovate: datasource=repology depName=alpine_3_24/gettext versioning=loose
 ARG         GETTEXT_VERSION="1.0-r0"
